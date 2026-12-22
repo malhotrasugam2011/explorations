@@ -1,0 +1,8 @@
+# Understand HTML (why they exist)
+# Understand CSS (why they exist)
+# Understand Boostrap (why they exist)
+# Understand TypeScript (why they exist)
+# Understand Rest APIs
+# understand API Keys used to authenticate.
+# Build a Project based on https://finnhub.io/docs/api/symbol-search
+# This project should provide a nice UI to the user so that they can check the current price of a stock.
